@@ -1,4 +1,104 @@
 
+//28. mapやfilterを使った配列の処理の回
+
+const nameArr = ["田中", "山田", "じゃけえ"];
+const newNameArr = nameArr.map((name) => {
+    if(name === "じゃけえ") {
+        return name;
+    } else {
+        return `${name}さん`;
+    };
+});
+
+/*
+const numArr = [1, 2, 3, 4, 5];
+const newNumArr = numArr.filter((num) => {
+    return num % 2 === 1;
+});
+console.log(newNumArr);
+*/
+
+/*
+const nameArr = ["田中", "山田", "じゃけえ"];
+for (let index = 0; index < nameArr.length; index++) {
+    console.log(nameArr[index]);
+}
+
+nameArr.map((name) => {
+    console.log(name);
+});
+
+const nameArr2 = nameArr.map((name) => {
+    return name;
+});
+console.log(nameArr2);
+*/
+
+//27.スプレッド構文の回
+/*
+//配列の展開
+const arr1 = [1, 2];
+// console.log(arr1);
+// console.log(...arr1);
+
+const sumFunc = (num1, num2) => console.log(num1 + num2);
+sumFunc(arr1[0], arr1[1]);
+sumFunc(...arr1);
+*/
+
+/*
+//まとめる
+const arr2 = [1, 2, 3, 4, 5];
+const [num1, num2, ...arr3] = arr2;
+console.log(num1);
+console.log(num2);
+console.log(arr3);
+*/
+
+/*
+//配列のコピー、結合
+const arr4 = [10, 20];
+const arr5 = [30, 40];
+
+const arr6 = [...arr4];
+console.log(arr4);
+console.log(arr6);
+
+const arr7 = [...arr4, ...arr5];
+console.log(arr7);
+*/
+
+//26.オブジェクトの省略記法の回
+/*
+const name = "じゃけえ";
+const age = 31;
+
+const myProfile = {
+    name,
+    age
+};
+//const myProfile = { name, age };
+console.log(myProfile);
+*/
+
+
+//25.デフォルト値の回
+/*
+const sayHello = (name = "ゲスト") => console.log(`こんにちは!${name}さん!`);
+sayHello("じゃけえ");
+sayHello();
+*/
+
+/*
+const myProfile = {
+    age: 31
+};
+const { age, name = "ゲスト" } = myProfile;
+console.log(age);
+console.log(name);
+*/
+
+/*
 //24.分割代入の回
 
 const myProfile = ["じゃけえ", 31];
@@ -8,6 +108,8 @@ console.log(message3);
 const [name, age] = myProfile;
 const message4 = `名前は${name}です。年齢は${age}です。`;
 console.log(message4);
+*/
+
 /*
 const myProfile = {
     name: "じゃけえ",
