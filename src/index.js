@@ -1,6 +1,59 @@
 
-//28. mapやfilterを使った配列の処理の回
+//30. 論理演算子の本当の意味を知ろうの回
 
+const flag1 = true;
+const flag2 = false;
+
+if(flag1 || flag2) {
+    console.log("1か2はtrueになります");
+}
+if(flag1 && flag2) {
+    console.log("1も2もtrueになります");
+}
+
+// ||は左側がtruthyの時その時点で返却する
+const num = undefined;
+const fee = num || "金額未設定です";
+console.log(fee);
+
+// &&は左側がfalsyの時その時点で返却する
+const num2 = 100;
+const fee2 = num2 && "何か設定されました";
+console.log(fee2);
+
+/*
+const val = 1;
+if (val) {
+    console.log("valはtruthyです");
+} else {
+    console.log("valはfalsyです");
+}
+*/
+
+//29. 三項演算子の回
+/*
+//ある条件 ? 条件がtrueの時 : 条件がfalseの時
+const val1 = 1 > 2 ? "trueです" : "falseです";
+console.log(val1);
+*/
+
+/*
+const num = "1300";
+console.log(num.toLocaleString());
+
+const formattedNum = typeof num === 'number' ? num.toLocaleString() : "数値を入力してください";
+console.log(formattedNum);
+*/
+
+/*
+const checkSum = (num1, num2) => {
+    return num1 + num2 > 100 ? "100を超えています!!" : "許容範囲内です";
+}
+console.log(checkSum(60, 50));
+*/
+
+/*
+//28. mapやfilterを使った配列の処理の回
 const nameArr = ["田中", "山田", "じゃけえ"];
 const newNameArr = nameArr.map((name) => {
     if(name === "じゃけえ") {
@@ -9,6 +62,7 @@ const newNameArr = nameArr.map((name) => {
         return `${name}さん`;
     };
 });
+*/
 
 /*
 const numArr = [1, 2, 3, 4, 5];
